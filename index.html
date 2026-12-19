@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DariTap — Найди лекарство</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">DariTap.</div>
+
+    <nav>
+        <a href="#">Главная</a>
+        <a href="#categories">Категории</a>
+        <a href="#pharmacies">Аптеки</a>
+        <a href="#about">О проекте</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Найди нужное лекарство</h1>
+
+    <p>
+        Сравнивай цены и находи аптеки Каракалпакстана
+    </p>
+
+    <div class="search">
+    <input
+        type="text"
+        id="medicineInput"
+        placeholder="Например, Парацетамол..."
+    >
+    <button onclick="searchMedicine()">Найти</button>
+</div>
+
+<div id="searchResults" style="margin-top: 25px;"></div>
+</section>
+<section class="section" id="pharmacies">
+    <h2>Аптеки Каракалпакстана</h2>
+
+    <div class="categories">
+
+        <div class="category">
+            <div class="emoji">🏥</div>
+            <h3>Аптека №1</h3>
+            <p>Нукус</p>
+        </div>
+
+        <div class="category">
+            <div class="emoji">🏥</div>
+            <h3>Аптека №2</h3>
+            <p>Нукус</p>
+        </div>
+
+        <div class="category">
+            <div class="emoji">🏥</div>
+            <h3>Аптека №3</h3>
+            <p>Нукус</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="section" id="categories">
+    <h2>Категории товаров</h2>
+
+    <div class="categories">
+
+        <div class="category">
+            <div class="emoji">💊</div>
+            <h3>Лекарства</h3>
+        </div>
+
+        <div class="category">
+            <div class="emoji">🩹</div>
+            <h3>Первая помощь</h3>
+        </div>
+
+        <div class="category">
+            <div class="emoji">🧴</div>
+            <h3>Уход и гигиена</h3>
+        </div>
+
+        <div class="category">
+            <div class="emoji">🌿</div>
+            <h3>Витамины</h3>
+        </div>
+
+    </div>
+</section>
+
+<section class="section" id="about">
+    <h2>О DariTap</h2>
+    <p>
+        DariTap — платформа для поиска лекарств,
+        сравнения цен и поиска аптек в Каракалпакстане.
+        Наша цель — сделать поиск необходимых препаратов
+        проще и удобнее.
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 DariTap. Все права защищены.</p>
+    <p>Каракалпакстан, Узбекистан</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
+
+
